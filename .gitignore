@@ -1,0 +1,61 @@
+# ==========================================
+# 🧩 POSITIONAL INVERTED INDEX PROJECT
+# ==========================================
+
+# -------------------------------
+# 🔧 Compiled & Build Artifacts
+# -------------------------------
+*.exe
+*.o
+*.obj
+*.out
+*.dll
+*.pdb
+
+# -------------------------------
+# 🧱 Intermediate Files & Outputs
+# -------------------------------
+/blocks/
+/tokens/
+/output/
+/index/
+/build/
+/bin/
+
+# -------------------------------
+# 🧪 Logs, Dumps, Temp Files
+# -------------------------------
+*.log
+*.tmp
+*.bak
+
+# -------------------------------
+# 📄 OS / System Files
+# -------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------------
+# 💻 IDE & Editor Configs
+# -------------------------------
+.vscode/
+.idea/
+*.sln
+*.vcxproj*
+*.user
+*.code-workspace
+
+# -------------------------------
+# 🧾 Miscellaneous
+# -------------------------------
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# -------------------------------
+# 🧠 Optional Data Folders
+# Uncomment the next line to ignore all datasets
+# /data/

@@ -1,0 +1,448 @@
+patterns; token streams of spikes are indexed to reconstruct circuits. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+
+compressed index.
+
+patient records, normalize fields, and remove stopwords from notes. In this document we reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+cosine similarity between reports to index symptoms across the corpus. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+retrieve terms quickly, linking document identifiers to positions. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+memory-aware indexing of large health narratives. In this document we reference the
+positional postings_list and the inverted index. We track position counters and write_block
+checkpoints as memory fills a block. Each term_name is normalized with stemming and
+stopwords removed. document token posting docid position positions inverted index SPIMI
+merge block compressed stemming normalization stopwords dictionary term postings_list
+positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory flush sorted
+term_name vector unordered_map doc corpus The dictionary maps each term to a vector of
+postings with positions. Later we merge block_1 block_2 block_3 to form a final compressed
+index.
+
+patterns; token streams of spikes are indexed to reconstruct circuits. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+patient records, normalize fields, and remove stopwords from notes. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+cosine similarity between reports to index symptoms across the corpus. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+retrieve terms quickly, linking document identifiers to positions. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+memory-aware indexing of large health narratives. In this document we reference the
+positional postings_list and the inverted index. We track position counters and write_block
+checkpoints as memory fills a block. Each term_name is normalized with stemming and
+stopwords removed. document token posting docid position positions inverted index SPIMI
+merge block compressed stemming normalization stopwords dictionary term postings_list
+positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory flush sorted
+term_name vector unordered_map doc corpus The dictionary maps each term to a vector of
+postings with positions. Later we merge block_1 block_2 block_3 to form a final compressed
+index.
+
+patterns; token streams of spikes are indexed to reconstruct circuits. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+patient records, normalize fields, and remove stopwords from notes. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+cosine similarity between reports to index symptoms across the corpus. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+retrieve terms quickly, linking document identifiers to positions. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+memory-aware indexing of large health narratives. In this document we reference the
+positional postings_list and the inverted index. We track position counters and write_block
+checkpoints as memory fills a block. Each term_name is normalized with stemming and
+stopwords removed. document token posting docid position positions inverted index SPIMI
+merge block compressed stemming normalization stopwords dictionary term postings_list
+positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory flush sorted
+term_name vector unordered_map doc corpus The dictionary maps each term to a vector of
+postings with positions. Later we merge block_1 block_2 block_3 to form a final compressed
+index.
+
+patterns; token streams of spikes are indexed to reconstruct circuits. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+patient records, normalize fields, and remove stopwords from notes. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+cosine similarity between reports to index symptoms across the corpus. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+retrieve terms quickly, linking document identifiers to positions. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+memory-aware indexing of large health narratives. In this document we reference the
+positional postings_list and the inverted index. We track position counters and write_block
+checkpoints as memory fills a block. Each term_name is normalized with stemming and
+stopwords removed. document token posting docid position positions inverted index SPIMI
+merge block compressed stemming normalization stopwords dictionary term postings_list
+positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory flush sorted
+term_name vector unordered_map doc corpus The dictionary maps each term to a vector of
+postings with positions. Later we merge block_1 block_2 block_3 to form a final compressed
+index.
+
+patterns; token streams of spikes are indexed to reconstruct circuits. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+patient records, normalize fields, and remove stopwords from notes. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+cosine similarity between reports to index symptoms across the corpus. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+retrieve terms quickly, linking document identifiers to positions. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+memory-aware indexing of large health narratives. In this document we reference the
+positional postings_list and the inverted index. We track position counters and write_block
+checkpoints as memory fills a block. Each term_name is normalized with stemming and
+stopwords removed. document token posting docid position positions inverted index SPIMI
+merge block compressed stemming normalization stopwords dictionary term postings_list
+positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory flush sorted
+term_name vector unordered_map doc corpus The dictionary maps each term to a vector of
+postings with positions. Later we merge block_1 block_2 block_3 to form a final compressed
+index.
+
+patterns; token streams of spikes are indexed to reconstruct circuits. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+patient records, normalize fields, and remove stopwords from notes. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+cosine similarity between reports to index symptoms across the corpus. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+retrieve terms quickly, linking document identifiers to positions. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+memory-aware indexing of large health narratives. In this document we reference the
+positional postings_list and the inverted index. We track position counters and write_block
+checkpoints as memory fills a block. Each term_name is normalized with stemming and
+stopwords removed. document token posting docid position positions inverted index SPIMI
+merge block compressed stemming normalization stopwords dictionary term postings_list
+positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory flush sorted
+term_name vector unordered_map doc corpus The dictionary maps each term to a vector of
+postings with positions. Later we merge block_1 block_2 block_3 to form a final compressed
+index.
+
+patterns; token streams of spikes are indexed to reconstruct circuits. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+patient records, normalize fields, and remove stopwords from notes. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+cosine similarity between reports to index symptoms across the corpus. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+retrieve terms quickly, linking document identifiers to positions. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+memory-aware indexing of large health narratives. In this document we reference the
+positional postings_list and the inverted index. We track position counters and write_block
+checkpoints as memory fills a block. Each term_name is normalized with stemming and
+stopwords removed. document token posting docid position positions inverted index SPIMI
+merge block compressed stemming normalization stopwords dictionary term postings_list
+positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory flush sorted
+term_name vector unordered_map doc corpus The dictionary maps each term to a vector of
+postings with positions. Later we merge block_1 block_2 block_3 to form a final compressed
+index.
+
+patterns; token streams of spikes are indexed to reconstruct circuits. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+patient records, normalize fields, and remove stopwords from notes. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+cosine similarity between reports to index symptoms across the corpus. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+retrieve terms quickly, linking document identifiers to positions. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+memory-aware indexing of large health narratives. In this document we reference the
+positional postings_list and the inverted index. We track position counters and write_block
+checkpoints as memory fills a block. Each term_name is normalized with stemming and
+stopwords removed. document token posting docid position positions inverted index SPIMI
+merge block compressed stemming normalization stopwords dictionary term postings_list
+positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory flush sorted
+term_name vector unordered_map doc corpus The dictionary maps each term to a vector of
+postings with positions. Later we merge block_1 block_2 block_3 to form a final compressed
+index.
+
+patterns; token streams of spikes are indexed to reconstruct circuits. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+patient records, normalize fields, and remove stopwords from notes. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+cosine similarity between reports to index symptoms across the corpus. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+retrieve terms quickly, linking document identifiers to positions. In this document we
+reference the positional postings_list and the inverted index. We track position counters
+and write_block checkpoints as memory fills a block. Each term_name is normalized with
+stemming and stopwords removed. document token posting docid position positions inverted
+index SPIMI merge block compressed stemming normalization stopwords dictionary term
+postings_list positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory
+flush sorted term_name vector unordered_map doc corpus The dictionary maps each term to a
+vector of postings with positions. Later we merge block_1 block_2 block_3 to form a final
+compressed index.
+
+memory-aware indexing of large health narratives. In this document we reference the
+positional postings_list and the inverted index. We track position counters and write_block
+checkpoints as memory fills a block. Each term_name is normalized with stemming and
+stopwords removed. document token posting docid position positions inverted index SPIMI
+merge block compressed stemming normalization stopwords dictionary term postings_list
+positional tf-idf cosine lexicon write_block block_1 block_2 block_3 memory flush sorted
+term_name vector unordered_map doc corpus The dictionary maps each term to a vector of
+postings with positions. Later we merge block_1 block_2 block_3 to form a final compressed
+index.
